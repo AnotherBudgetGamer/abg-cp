@@ -1,0 +1,9 @@
+# Build Outputs
+*.o
+*.out
+*.exe
+*.a
+*.so
+
+# Compiled Program
+abg-cp
